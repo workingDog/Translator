@@ -95,7 +95,7 @@ struct MenuListView: View {
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
-            .searchable(text: $searchText, prompt: "Search restaurants")
+            .searchable(text: $searchText, prompt: "Search restaurant")
             .navigationTitle("Menu list")
             .navigationBarTitleDisplayMode(.inline)
         }

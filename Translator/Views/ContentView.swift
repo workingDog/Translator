@@ -48,8 +48,12 @@ struct ContentView: View {
                     Text("Menu translator")
                         .font(.system(size: 24, weight: .bold))
                     
-                    selectedImagesView
-                    
+                    if selectedImages.isEmpty {
+                        Text("Select a photo").font(.subheadline)
+                    } else {
+                        imageListView
+                    }
+                    Spacer()
                 }
                 .navigationDestination(item: $route) { route in
                     if route == .store {
@@ -119,15 +123,15 @@ struct ContentView: View {
         }
         // for testing
         .task {
-            if let uimg = UIImage(named: "testmenu2") {
-                selectedImages.append(ImageItem(uimage: uimg))
-            }
-            if let uimg = UIImage(named: "testmenu") {
-                selectedImages.append(ImageItem(uimage: uimg))
-            }
-            if let uimg = UIImage(named: "testSkew") {  // test5 testSkew
-                selectedImages.append(ImageItem(uimage: uimg))
-            }
+//            if let uimg = UIImage(named: "testmenu2") {
+//                selectedImages.append(ImageItem(uimage: uimg))
+//            }
+//            if let uimg = UIImage(named: "testmenu") {
+//                selectedImages.append(ImageItem(uimage: uimg))
+//            }
+//            if let uimg = UIImage(named: "testSkew") {  // test5 testSkew
+//                selectedImages.append(ImageItem(uimage: uimg))
+//            }
    
  //           doTest2()
             
@@ -145,7 +149,7 @@ struct ContentView: View {
     }
     
     @ViewBuilder
-    var selectedImagesView: some View {
+    var imageListView: some View {
         List {
             ForEach(selectedImages) { imgItem in
                 Image(uiImage: imgItem.uimage)
