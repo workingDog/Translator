@@ -4,6 +4,15 @@ Just an experiment to develop my own Japanese restaurant menu translation.
 
 Currently using OCR with **VNRecognizeTextRequest** and translation using **TranslationSession**.
 
+
+<p float="left">
+  <img src="ScreenShots/s1.png"  width="200"  height="400" />
+  <img src="ScreenShots/s2.png"  width="200"  height="400" /> 
+  <img src="ScreenShots/s3.png"  width="200"  height="400" /> 
+</p>
+
+
+
 Next step is to try AI, the **Vision** framework or something like that.
 
 To get the katakana data from sql
