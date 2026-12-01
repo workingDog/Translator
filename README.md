@@ -6,9 +6,9 @@ Currently using OCR with **VNRecognizeTextRequest** and translation using **Tran
 
 
 <p float="left">
-  <img src="ScreenShots/s1.png"  width="200"  height="400" />
-  <img src="ScreenShots/s2.png"  width="200"  height="400" /> 
-  <img src="ScreenShots/s3.png"  width="200"  height="400" /> 
+  <img src="Screenshots/s1.png"  width="200"  height="400" />
+  <img src="Screenshots/s2.png"  width="200"  height="400" /> 
+  <img src="Screenshots/s3.png"  width="200"  height="400" /> 
 </p>
 
 
